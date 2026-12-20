@@ -35,3 +35,4 @@ SKILL 要求 Agent 先通过 Content API 读取最新文档，并且只在用户
 - 代理政策：<https://nmcloud.space/help#agent-policy>
 - LLM 公开文档索引：<https://nmcloud.space/llms.txt>
 - 主 Skill 仓库：<https://github.com/nmcloudspace/nmcloud-agent-skill>
+- 只读 MCP Server：<https://github.com/nmcloudspace/nmcloud-mcp>

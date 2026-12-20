@@ -35,3 +35,4 @@ The Skill tells the agent to read live documentation through the Content API fir
 - Agent policy: <https://nmcloud.space/help#agent-policy>
 - Full public docs: <https://nmcloud.space/llms.txt>
 - Main Skill repository: <https://github.com/nmcloudspace/nmcloud-agent-skill>
+- Read-only MCP server: <https://github.com/nmcloudspace/nmcloud-mcp>
