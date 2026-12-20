@@ -1,0 +1,11 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "VPN & USDT Payments",
+      "description": "Static residential ISP VPN exits in US/JP/SG/DE, 230GB/month, USDT (ERC20) ordering and VPN subscription operations for AI agents.",
+      "skills": ["nmcloud-vpn"]
+    }
+  ]
+}
